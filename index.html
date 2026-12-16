@@ -9,11 +9,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.tailwindcss.com">
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 
     <!-- Security: Referrer Policy & Enhanced Content Security Policy -->
-    <meta name="referrer" content="no-referrer-when-downgrade">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://gc.zgo.at 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://clochstampfor60.github.io https://carlresume.goatcounter.com https://scamlingua.org; connect-src 'self' https://carlresume.goatcounter.com;">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com https://cdn.jsdelivr.net https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://clochstampfor60.github.io https://carlresume.goatcounter.com https://scamlingua.org; connect-src 'self' https://carlresume.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none';">
 
     <!-- Primary SEO Meta Tags -->
     <title>Carl Lochstampfor - Cybersecurity & AI Security Researcher</title>
@@ -108,7 +107,7 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
 
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.js" integrity="sha384-zuFoHkJ6+XzUchVtS39qBWxb+LvdA7aQ/ze8jYdufBf/A1jeuKGDBg4crfxvZAr8" crossorigin="anonymous"></script>
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
     
     <!-- Brand palette for the Tailwind Play CDN. Must load after the CDN
@@ -186,7 +185,7 @@
                 <!-- Inherits the row's slate-600/slate-400 rather than overriding it: this is
                      the one non-link in the bar, so it should sit quieter than the navy links
                      while still clearing 4.5:1 in both themes. -->
-                <span class="font-semibold">e-Resume v2.19.0</span>
+                <span class="font-semibold">e-Resume v2.19.1</span>
             </div>
         </section>
 
@@ -405,8 +404,8 @@
                                                     </a>
                                                     <div class="bg-slate-900/80 text-white p-2 text-xs italic text-center">Sample output: skeptical victim resists social engineering</div>
                                                 </div>
-                                                <button type="button" onclick="moveCarousel('covaCarousel', -1)" aria-label="Previous screenshot" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❮</button>
-                                                <button type="button" onclick="moveCarousel('covaCarousel', 1)" aria-label="Next screenshot" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❯</button>
+                                                <button type="button" data-carousel="covaCarousel" data-dir="-1" aria-label="Previous screenshot" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❮</button>
+                                                <button type="button" data-carousel="covaCarousel" data-dir="1" aria-label="Next screenshot" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❯</button>
                                             </div>
                                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 italic text-center">Live pipeline screenshots: generation → sample dialogue</p>
                                         </div>
@@ -506,8 +505,8 @@
                                                     </a>
                                                     <div class="bg-slate-900/80 text-white p-2 text-xs italic text-center">Final dataset: 10,995 conversations across 8 fraud categories</div>
                                                 </div>
-                                                <button type="button" onclick="moveCarousel('covaxCarousel', -1)" aria-label="Previous screenshot" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❮</button>
-                                                <button type="button" onclick="moveCarousel('covaxCarousel', 1)" aria-label="Next screenshot" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❯</button>
+                                                <button type="button" data-carousel="covaxCarousel" data-dir="-1" aria-label="Previous screenshot" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❮</button>
+                                                <button type="button" data-carousel="covaxCarousel" data-dir="1" aria-label="Next screenshot" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❯</button>
                                             </div>
                                             <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 italic text-center">Scaling &amp; QA screenshots: quality scan → final dataset</p>
                                         </div>
@@ -832,8 +831,8 @@
                                     <div class="bg-slate-900/80 text-white p-3 text-xs italic text-center">Step 8: ACCESS PROOF - Server enforcing user-specific directory isolation (DAC)</div>
                                 </div>
                             </div>
-                            <button onclick="moveSlide(-1)" aria-label="Previous Slide" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❮</button>
-                            <button onclick="moveSlide(1)" aria-label="Next Slide" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❯</button>
+                            <button data-slide-dir="-1" aria-label="Previous Slide" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❮</button>
+                            <button data-slide-dir="1" aria-label="Next Slide" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-11 h-11 inline-flex items-center justify-center rounded-full transition font-bold no-print">❯</button>
                         </div>
 
                         <div class="space-y-4 text-sm text-slate-700 dark:text-slate-300">
@@ -929,8 +928,8 @@
                                         </a>
                                         <div class="bg-slate-900/80 text-white p-2 text-xs italic text-center min-h-[3rem] flex items-center justify-center">Private research assistant answering from the local library, with cited sources</div>
                                     </div>
-                                    <button type="button" onclick="moveCarousel('homeLabCarousel', -1)" aria-label="Previous screenshot" class="absolute left-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-700/60 text-white ring-1 ring-white/40 hover:ring-white/70 w-12 h-12 inline-flex items-center justify-center rounded-full transition text-lg font-bold no-print">❮</button>
-                                    <button type="button" onclick="moveCarousel('homeLabCarousel', 1)" aria-label="Next screenshot" class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-700/60 text-white ring-1 ring-white/40 hover:ring-white/70 w-12 h-12 inline-flex items-center justify-center rounded-full transition text-lg font-bold no-print">❯</button>
+                                    <button type="button" data-carousel="homeLabCarousel" data-dir="-1" aria-label="Previous screenshot" class="absolute left-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-700/60 text-white ring-1 ring-white/40 hover:ring-white/70 w-12 h-12 inline-flex items-center justify-center rounded-full transition text-lg font-bold no-print">❮</button>
+                                    <button type="button" data-carousel="homeLabCarousel" data-dir="1" aria-label="Next screenshot" class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-700/60 text-white ring-1 ring-white/40 hover:ring-white/70 w-12 h-12 inline-flex items-center justify-center rounded-full transition text-lg font-bold no-print">❯</button>
                                 </div>
                                 <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 italic text-center">Select any image to open it full size.</p>
                             </div>
@@ -1001,8 +1000,8 @@
                                         </a>
                                         <div class="bg-slate-900/80 text-white p-2 text-xs italic text-center min-h-[3rem] flex items-center justify-center">Calendar: done, cardio, recovery days and PRs</div>
                                     </div>
-                                    <button type="button" onclick="moveCarousel('hrCarousel', -1)" aria-label="Previous screenshot" class="absolute left-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-700/60 text-white ring-1 ring-white/40 hover:ring-white/70 w-12 h-12 inline-flex items-center justify-center rounded-full transition text-lg font-bold no-print">&#10094;</button>
-                                    <button type="button" onclick="moveCarousel('hrCarousel', 1)" aria-label="Next screenshot" class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-700/60 text-white ring-1 ring-white/40 hover:ring-white/70 w-12 h-12 inline-flex items-center justify-center rounded-full transition text-lg font-bold no-print">&#10095;</button>
+                                    <button type="button" data-carousel="hrCarousel" data-dir="-1" aria-label="Previous screenshot" class="absolute left-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-700/60 text-white ring-1 ring-white/40 hover:ring-white/70 w-12 h-12 inline-flex items-center justify-center rounded-full transition text-lg font-bold no-print">&#10094;</button>
+                                    <button type="button" data-carousel="hrCarousel" data-dir="1" aria-label="Next screenshot" class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-700/60 text-white ring-1 ring-white/40 hover:ring-white/70 w-12 h-12 inline-flex items-center justify-center rounded-full transition text-lg font-bold no-print">&#10095;</button>
                                 </div>
                                 <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 italic text-center">Select any image to open it full size.</p>
                             </div>
@@ -1229,8 +1228,8 @@
     <!-- GSAP + ScrollTrigger (loaded before GoatCounter; synchronous so `gsap`/`ScrollTrigger`
          are defined by the time the DOMContentLoaded handler above runs). If these fail to load,
          the JS falls back to CSS reveals and instant counters — nothing breaks. -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
 
     <!-- GoatCounter Analytics -->
     <script data-goatcounter="https://carlresume.goatcounter.com/count"

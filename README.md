@@ -2,7 +2,7 @@
 
 A hardened, interactive résumé site for a cybersecurity undergraduate and AI security researcher — published research, live project work, and a recruiter-ready PDF, all served as static HTML from GitHub Pages.
 
-**Live site:** <https://clochstampfor60.github.io/resume/> · **Current release:** e-Resume v2.19.0
+**Live site:** <https://clochstampfor60.github.io/resume/> · **Current release:** e-Resume v2.19.1
 
 ---
 
@@ -28,7 +28,10 @@ This repository is more than a static document; it is a hardened, search-optimiz
 ### 🛡️ Security & Integrity
 
 * **Content Security Policy:** Explicit allowlists per directive (`script-src`, `style-src`, `font-src`, `img-src`, `connect-src`) — every third-party origin the page uses is named, and nothing else can load.
-* **Referrer Policy:** `no-referrer-when-downgrade`, so outbound navigation never leaks the referrer to an insecure origin.
+* **No inline script execution:** `script-src` omits `'unsafe-inline'`; every handler is attached from `app.js`, so an injected `<script>` or `onclick=` will not run.
+* **Subresource Integrity:** Chart.js and GSAP are version-pinned with `sha384` integrity hashes, so a tampered CDN file is refused by the browser.
+* **CSP hardening extras:** `object-src 'none'`, `base-uri 'self'`, and `form-action 'none'`.
+* **Referrer Policy:** `strict-origin-when-cross-origin`, so other sites see only the origin, never the full page URL, and nothing is sent to insecure origins.
 * **Outbound link hardening:** Every `target="_blank"` link carries `rel="noopener noreferrer"`.
 * **Static by design:** No server, no backend, no forms, no cookies — a deliberately minimal attack surface.
 * **Contact data:** Addresses appear as human-readable links only; nothing contactable is embedded in the structured data.

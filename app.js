@@ -174,6 +174,21 @@ document.addEventListener('click', function (e) {
 // =====================
 // Theme Toggle Logic
 // =====================
+// =====================
+// Carousel button wiring (CSP: no inline onclick handlers)
+// Buttons declare data-carousel + data-dir (research/project mini-carousels)
+// or data-slide-dir (File System carousel); one delegated listener handles all.
+// =====================
+document.addEventListener('click', function(e) {
+    const btn = e.target.closest('[data-carousel], [data-slide-dir]');
+    if (!btn) return;
+    if (btn.dataset.carousel) {
+        moveCarousel(btn.dataset.carousel, parseInt(btn.dataset.dir, 10));
+    } else {
+        moveSlide(parseInt(btn.dataset.slideDir, 10));
+    }
+});
+
 document.addEventListener('DOMContentLoaded', function() {
     showSlide(0);
     initScrollReveal();
